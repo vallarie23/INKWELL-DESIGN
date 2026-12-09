@@ -1,9 +1,9 @@
-# Inkwell website
+# INKWELL-DESIGN
 
-A Django landing page for Inkwell Publishers, Cyber Cafe and Graphic Design.
-
-The site includes a selected-work gallery at `/work/` and a testimonials page at
+A Django website for Inkwell Publishers, Cyber Cafe and Graphic Design.
+It includes a selected-work gallery at `/work/` and a testimonials page at
 `/testimonials/`. The gallery uses the project images supplied for the site.
+
 The testimonials page intentionally contains no sample customer quotes; add
 approved customer feedback when it is available.
 
