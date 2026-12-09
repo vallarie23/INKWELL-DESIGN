@@ -1,0 +1,118 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f6f2">
+    <meta name="description" content="A selection of Inkwell's print, design and branding work.">
+    <title>Our Work — Inkwell</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'studio/css/site.css' %}">
+</head>
+<body>
+    <div class="topbar">
+        <div class="topbar-inner">
+            <div class="topbar-details">
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Jomo+Kenyatta+Sports+Ground+Kisumu" target="_blank" rel="noopener">Jomo Kenyatta Sports Ground, Kisumu</a>
+                <a href="tel:0185275704">018 527 5704</a>
+                <a href="mailto:inkwellkisumu@gmail.com">inkwellkisumu@gmail.com</a>
+                <span>Mon–Fri: 8am–6pm; Sat: 10am–2pm</span>
+            </div>
+            <div class="topbar-social" aria-label="Social links">
+                <a href="https://www.facebook.com/inkwelldesign0" target="_blank" rel="noopener" aria-label="Facebook">FB</a>
+                <a href="https://www.instagram.com/Inkwell_design0" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+                <a href="https://wa.me/254791231340" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+            </div>
+        </div>
+    </div>
+    <header class="site-header">
+        <a class="wordmark" href="{% url 'home' %}" aria-label="Inkwell home">
+            <span>INK</span><span class="wordmark-light">well</span><span class="wordmark-dot">.</span>
+        </a>
+        <nav class="desktop-nav" aria-label="Main navigation">
+            <a href="{% url 'home' %}">Home</a>
+            <a href="{% url 'home' %}#about">About</a>
+            <a href="{% url 'home' %}#services">Services</a>
+            <a class="active" href="{% url 'work' %}" aria-current="page">Gallery</a>
+            <a href="{% url 'home' %}#contact">Contact</a>
+        </nav>
+        <a class="header-cta" href="tel:0185275704">Get your quotation <span aria-hidden="true">↗</span></a>
+        <nav class="mobile-links" aria-label="Quick links">
+            <a href="{% url 'home' %}#about">About</a>
+            <a href="{% url 'work' %}">Work</a>
+            <a href="{% url 'testimonials' %}">Reviews</a>
+        </nav>
+        <a class="mobile-call" href="tel:0791231340" aria-label="Call Inkwell">Call</a>
+    </header>
+
+    <main>
+        <section class="page-hero work-hero">
+            <p class="eyebrow">SELECTED PROJECTS</p>
+            <h1>Our <span class="highlight">work.</span></h1>
+            <p class="page-lede">Print · Design · Branding</p>
+        </section>
+
+        <section class="portfolio section-wrap" aria-label="Selected work">
+            <div class="work-grid">
+                <article class="work-card">
+                    <img src="{% static 'studio/images/event-poster.jpeg' %}" alt="Red Rise and Conquer event poster design" loading="lazy">
+                    <div class="work-meta"><span>POSTER</span></div>
+                    <h2>Rise &amp; Conquer</h2>
+                </article>
+                <article class="work-card">
+                    <img src="{% static 'studio/images/stationery-set.jpeg' %}" alt="Coordinated company profile, certificate and stationery designs" loading="lazy">
+                    <div class="work-meta"><span>STATIONERY</span></div>
+                    <h2>Company stationery</h2>
+                </article>
+                <article class="work-card">
+                    <img src="{% static 'studio/images/coffee-branding.jpeg' %}" alt="Coffee pouch and takeaway cup packaging design" loading="lazy">
+                    <div class="work-meta"><span>PACKAGING</span></div>
+                    <h2>Good coffee, good branding</h2>
+                </article>
+                <article class="work-card">
+                    <img src="{% static 'studio/images/calendar-design.jpeg' %}" alt="Red and black 2025 calendar design" loading="lazy">
+                    <div class="work-meta"><span>CALENDAR</span></div>
+                    <h2>2025 calendar</h2>
+                </article>
+                <article class="work-card">
+                    <img src="{% static 'studio/images/event-flag.jpeg' %}" alt="Colorful branded feather flag displayed at a public event" loading="lazy">
+                    <div class="work-meta"><span>EVENT BRANDING</span></div>
+                    <h2>Outdoor event flag</h2>
+                </article>
+                <article class="work-card">
+                    <img src="{% static 'studio/images/britam-rollup.jpeg' %}" alt="Britam insurance promotional roll-up banner displayed in a lobby" loading="lazy">
+                    <div class="work-meta"><span>ROLL-UP BANNER</span></div>
+                    <h2>Britam</h2>
+                </article>
+                <article class="work-card">
+                    <img src="{% static 'studio/images/print-shop-banner.jpeg' %}" alt="Large-format print and branding banners displayed in a print shop" loading="lazy">
+                    <div class="work-meta"><span>BANNERS</span></div>
+                    <h2>Print shop display</h2>
+                </article>
+                <article class="work-card">
+                    <img src="{% static 'studio/images/salon-signage.jpeg' %}" alt="Dee's Nail Parlour storefront banner featuring its services" loading="lazy">
+                    <div class="work-meta"><span>SIGNAGE</span></div>
+                    <h2>Dee's Nail Parlour</h2>
+                </article>
+            </div>
+        </section>
+
+        <section class="work-cta">
+            <h2>Need print or design?</h2>
+            <a class="button button-light" href="{% url 'home' %}#contact">Contact us <span aria-hidden="true">↗</span></a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="wordmark footer-wordmark" href="{% url 'home' %}"><span>INK</span><span class="wordmark-light">well</span><span class="wordmark-dot">.</span></a>
+        <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="{% url 'work' %}">Work</a>
+            <a href="{% url 'testimonials' %}">Reviews</a>
+        </nav>
+        <a class="back-top" href="#">↑ Top</a>
+    </footer>
+</body>
+</html>

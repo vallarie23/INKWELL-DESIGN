@@ -1,0 +1,76 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f6f2">
+    <meta name="description" content="Customer testimonials for Inkwell Publishers, Cyber Cafe and Graphic Design.">
+    <title>Testimonials — Inkwell</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'studio/css/site.css' %}">
+</head>
+<body>
+    <div class="topbar">
+        <div class="topbar-inner">
+            <div class="topbar-details">
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Jomo+Kenyatta+Sports+Ground+Kisumu" target="_blank" rel="noopener">Jomo Kenyatta Sports Ground, Kisumu</a>
+                <a href="tel:0185275704">018 527 5704</a>
+                <a href="mailto:inkwellkisumu@gmail.com">inkwellkisumu@gmail.com</a>
+                <span>Mon–Fri: 8am–6pm; Sat: 10am–2pm</span>
+            </div>
+            <div class="topbar-social" aria-label="Social links">
+                <a href="https://www.facebook.com/inkwelldesign0" target="_blank" rel="noopener" aria-label="Facebook">FB</a>
+                <a href="https://www.instagram.com/Inkwell_design0" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+                <a href="https://wa.me/254791231340" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+            </div>
+        </div>
+    </div>
+    <header class="site-header">
+        <a class="wordmark" href="{% url 'home' %}" aria-label="Inkwell home">
+            <span>INK</span><span class="wordmark-light">well</span><span class="wordmark-dot">.</span>
+        </a>
+        <nav class="desktop-nav" aria-label="Main navigation">
+            <a href="{% url 'home' %}">Home</a>
+            <a href="{% url 'home' %}#about">About</a>
+            <a href="{% url 'home' %}#services">Services</a>
+            <a href="{% url 'work' %}">Gallery</a>
+            <a href="{% url 'home' %}#contact">Contact</a>
+        </nav>
+        <a class="header-cta" href="tel:0185275704">Get your quotation <span aria-hidden="true">↗</span></a>
+        <nav class="mobile-links" aria-label="Quick links">
+            <a href="{% url 'home' %}#about">About</a>
+            <a href="{% url 'work' %}">Work</a>
+            <a href="{% url 'testimonials' %}">Reviews</a>
+        </nav>
+        <a class="mobile-call" href="tel:0791231340" aria-label="Call Inkwell">Call</a>
+    </header>
+
+    <main>
+        <section class="page-hero testimonial-hero">
+            <p class="eyebrow">CUSTOMER FEEDBACK</p>
+            <h1>Reviews.</h1>
+            <p class="page-lede">Feedback from our customers will appear here.</p>
+        </section>
+
+        <section class="testimonial-section section-wrap">
+            <div class="testimonial-note">
+                <h2>Reviews coming soon.</h2>
+                <a class="button button-dark" href="{% url 'home' %}#contact">Contact us <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="testimonial-art" aria-hidden="true"><span>INKWELL</span></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="wordmark footer-wordmark" href="{% url 'home' %}"><span>INK</span><span class="wordmark-light">well</span><span class="wordmark-dot">.</span></a>
+        <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="{% url 'work' %}">Work</a>
+            <a href="{% url 'testimonials' %}">Reviews</a>
+        </nav>
+        <a class="back-top" href="#">↑ Top</a>
+    </footer>
+</body>
+</html>
